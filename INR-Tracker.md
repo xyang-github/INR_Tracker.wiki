@@ -85,13 +85,13 @@ A double click on any of the other columns (or an empty Comment column) will aut
 The Events tab will display a table of events in the database. The information displayed are Date, Clinical Event, and Comment. If more than one event is entered per date, the comment will only appear once instead of for each individual event. When editing events, only the comment can be changed. If anything else needs to be changed, it is best to delete the event and re-enter with the updated information.
 
 <h2>Indications</h2>
-<img src="https://github.com/xyang-github/INR_Tracker/blob/439701f979e41f5621afcab73ea15370ab092f1c/resource/screenshot/indication.JPG">
+<img src="https://github.com/xyang-github/INR_Tracker/blob/439701f979e41f5621afcab73ea15370ab092f1c/resource/screenshot/indication.JPG"><br>
 Displays all the indications entered. Indications can be added, edited or deleted from this window. It is best to avoid abbreviations (e.g. afib, dvt, pe). It is best to denote treatment versus prophylaxis in parentheses. For example: pulmonary embolism (treatment)" and "pulmonary embolism (prophylaxis)."
 
 <h2>Events</h2>
-<img src="https://github.com/xyang-github/INR_Tracker/blob/439701f979e41f5621afcab73ea15370ab092f1c/resource/screenshot/event_list.JPG">
+<img src="https://github.com/xyang-github/INR_Tracker/blob/439701f979e41f5621afcab73ea15370ab092f1c/resource/screenshot/event_list.JPG"><br>
 Displays all the events entered. Events can be added, edited or deleted from this window.
 
 <h2>Clinic Summary</h2>
-<img src="https://github.com/xyang-github/INR_Tracker/blob/439701f979e41f5621afcab73ea15370ab092f1c/resource/screenshot/clinic%20report.JPG">
+<img src="https://github.com/xyang-github/INR_Tracker/blob/439701f979e41f5621afcab73ea15370ab092f1c/resource/screenshot/clinic%20report.JPG"><br>
 A clinic report can be generated with certain metrics. These metrics can be toggled between All patients, Active patients and Inactive patients. The information can also be exported to a PDF format if desired.
