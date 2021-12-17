@@ -1,4 +1,3 @@
-# INR Tracker
 <img src="https://github.com/xyang-github/INR_Tracker/blob/a60dc19e7998effba6e3cd12b8989e19115ccb11/resource/screenshot/main.JPG">
 
 <h2>Introduction</h2>
